@@ -1,0 +1,2 @@
+# newcontract
+new contract test
